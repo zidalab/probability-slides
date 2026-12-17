@@ -1,0 +1,8 @@
+id: my-review
+title: 复习课标题
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - slides.md
+output: My-Review.html

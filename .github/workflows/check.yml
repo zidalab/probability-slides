@@ -1,0 +1,29 @@
+name: Verify course
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      PROB_NO_PAUSE: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies and build as a teacher
+        run: .\install.bat
+      - run: npm run check
+      - run: .\build.bat 3
+      - run: npm run verify:decks
+      - name: Check that the committed slide index is up to date
+        run: git diff --exit-code -- SLIDE_INDEX.md

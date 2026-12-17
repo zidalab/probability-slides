@@ -1,0 +1,12 @@
+chapter: 3
+title: 多维随机变量及其分布
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 00-introduction.md
+  - 01-two-dimensional-random-variables.md
+  - 02-marginal-distributions.md
+  - 03-conditional-distributions.md
+  - 04-independent-random-variables.md
+  - 05-summary-and-exercises.md

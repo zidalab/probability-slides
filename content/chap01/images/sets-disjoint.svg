@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="A 与 B 互斥">
+<title>A 与 B 互斥</title>
+<rect width="680" height="350" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<rect x="35" y="35" width="610" height="280" rx="3" fill="#f6f9fa" stroke="#637882" stroke-width="2"/><text x="615" y="295" text-anchor="middle" >S</text><ellipse cx="200" cy="175" rx="100" ry="95" fill="#cfe8e4" stroke="#007a78" stroke-width="3"/><ellipse cx="475" cy="175" rx="100" ry="95" fill="#eee1d8" stroke="#b45632" stroke-width="3"/><text x="200" y="185" text-anchor="middle" >A</text><text x="475" y="185" text-anchor="middle" >B</text>
+</g>
+</svg>

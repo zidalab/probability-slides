@@ -1,0 +1,10 @@
+chapter: 4
+title: 随机变量的数字特征
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-expectation.md
+  - 02-variance.md
+  - 03-covariance.md
+  - 04-exercises.md

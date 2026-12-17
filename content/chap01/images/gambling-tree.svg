@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-label="未完成赌博的概率树">
+<title>未完成赌博的概率树</title>
+<rect width="720" height="440" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<line x1="100" y1="205" x2="335" y2="95" stroke="#152d3b" stroke-width="3"/><line x1="100" y1="205" x2="335" y2="295" stroke="#152d3b" stroke-width="3"/><line x1="335" y1="295" x2="560" y2="220" stroke="#152d3b" stroke-width="3"/><line x1="335" y1="295" x2="560" y2="365" stroke="#152d3b" stroke-width="3"/><text x="85" y="175" text-anchor="middle" >比分 2:1</text><text x="190" y="132" text-anchor="middle" >0.50</text><text x="190" y="284" text-anchor="middle" >0.50</text><text x="335" y="78" text-anchor="middle" >甲直接获胜</text><text x="335" y="325" text-anchor="middle" >比分 2:2</text><text x="450" y="233" text-anchor="middle" >0.50</text><text x="450" y="362" text-anchor="middle" >0.50</text><text x="560" y="200" text-anchor="middle" >甲获胜</text><text x="560" y="405" text-anchor="middle" >乙获胜</text>
+</g>
+</svg>

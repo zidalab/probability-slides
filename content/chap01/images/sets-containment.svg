@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="A 包含于 B">
+<title>A 包含于 B</title>
+<rect width="680" height="350" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<rect x="35" y="35" width="610" height="280" rx="3" fill="#f6f9fa" stroke="#637882" stroke-width="2"/><text x="615" y="295" text-anchor="middle" >S</text><ellipse cx="340" cy="175" rx="225" ry="115" fill="#e9f0f6" stroke="#526aab" stroke-width="3"/><ellipse cx="295" cy="175" rx="105" ry="65" fill="#cfe8e4" stroke="#007a78" stroke-width="3"/><text x="295" y="185" text-anchor="middle" >A</text><text x="505" y="185" text-anchor="middle" >B</text>
+</g>
+</svg>

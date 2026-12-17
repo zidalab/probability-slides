@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330">
+  <title>三角形概率密度函数</title>
+  <desc>f(x) 在区间 [-1,0) 上等于 1+x，在 [0,1) 上等于 1-x，其他位置为 0。图像经过 (-1,0)、(0,1)、(1,0)，关于纵轴对称。</desc>
+  <path d="M124 260 L280 70 L436 260 Z" fill="#edf7f6"/>
+  <g fill="none" stroke="#647781" stroke-width="2">
+    <path d="M48 260 H524 M280 292 V30"/>
+    <path d="M124 254 V266 M436 254 V266 M274 70 H286"/>
+  </g>
+  <g fill="#647781">
+    <path d="M528 260 L516 254 V266 Z"/>
+    <path d="M280 26 L274 38 H286 Z"/>
+  </g>
+  <path d="M62 260 H124 L280 70 L436 260 H506" fill="none" stroke="#007a78" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#007a78">
+    <circle cx="124" cy="260" r="4.5"/>
+    <circle cx="280" cy="70" r="4.5"/>
+    <circle cx="436" cy="260" r="4.5"/>
+  </g>
+  <g fill="#152d3b" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="28">
+    <text x="124" y="298" text-anchor="middle">−1</text>
+    <text x="263" y="298" text-anchor="end">0</text>
+    <text x="436" y="298" text-anchor="middle">1</text>
+    <text x="261" y="80" text-anchor="end">1</text>
+    <text x="530" y="272" font-style="italic">x</text>
+    <text x="298" y="39" font-style="italic">f(x)</text>
+  </g>
+  <g fill="#007a78" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="28">
+    <text x="117" y="144">1 + <tspan font-style="italic">x</tspan></text>
+    <text x="362" y="144">1 − <tspan font-style="italic">x</tspan></text>
+  </g>
+</svg>

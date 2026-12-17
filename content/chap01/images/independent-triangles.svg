@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="独立但不互斥的区域">
+<title>独立但不互斥的区域</title>
+<rect width="680" height="430" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<rect x="160" y="40" width="350" height="350" fill="#f3eedc" stroke="#152d3b" stroke-width="3"/><polygon points="160,40 335,215 160,390" fill="#cfe8e4"/><line x1="160" y1="40" x2="510" y2="390" stroke="#152d3b" stroke-width="3"/><line x1="160" y1="390" x2="510" y2="40" stroke="#152d3b" stroke-width="3"/><text x="335" y="130" text-anchor="middle" >B</text><text x="335" y="330" text-anchor="middle" >A</text><text x="220" y="225" text-anchor="middle" >AB</text>
+</g>
+</svg>

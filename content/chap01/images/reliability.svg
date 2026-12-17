@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-label="先串联再并联的系统">
+<title>先串联再并联的系统</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<line x1="50" y1="180" x2="140" y2="180" stroke="#152d3b" stroke-width="3"/><line x1="140" y1="80" x2="140" y2="280" stroke="#152d3b" stroke-width="3"/><line x1="540" y1="80" x2="540" y2="280" stroke="#152d3b" stroke-width="3"/><line x1="540" y1="180" x2="630" y2="180" stroke="#152d3b" stroke-width="3"/><line x1="140" y1="80" x2="540" y2="80" stroke="#152d3b" stroke-width="3"/><rect x="180" y="48" width="80" height="64" fill="#f0f7f6" stroke="#007a78" stroke-width="3"/><rect x="350" y="48" width="80" height="64" fill="#f0f7f6" stroke="#007a78" stroke-width="3"/><line x1="140" y1="280" x2="540" y2="280" stroke="#152d3b" stroke-width="3"/><rect x="180" y="248" width="80" height="64" fill="#f0f7f6" stroke="#007a78" stroke-width="3"/><rect x="350" y="248" width="80" height="64" fill="#f0f7f6" stroke="#007a78" stroke-width="3"/><text x="220" y="90" text-anchor="middle" >1</text><text x="390" y="90" text-anchor="middle" >2</text><text x="220" y="290" text-anchor="middle" >3</text><text x="390" y="290" text-anchor="middle" >4</text>
+</g>
+</svg>

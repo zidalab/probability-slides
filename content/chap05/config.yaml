@@ -1,0 +1,8 @@
+chapter: 5
+title: 大数定律及中心极限定理
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-law-of-large-numbers.md
+  - 02-central-limit-theorem.md

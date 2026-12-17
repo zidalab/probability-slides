@@ -1,0 +1,12 @@
+chapter: 7
+title: 参数估计
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-estimation-overview.md
+  - 02-moment-estimation.md
+  - 03-maximum-likelihood.md
+  - 04-classroom-exercises.md
+  - 05-estimator-criteria.md
+  - 06-homework.md

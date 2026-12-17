@@ -1,0 +1,30 @@
+{
+  "name": "probability-slides",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "description": "Offline Markdown to Reveal.js course decks",
+  "dependencies": {
+    "katex": "0.16.22",
+    "markdown-it": "14.1.0",
+    "reveal.js": "5.2.1",
+    "yaml": "2.8.1"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "watch": "node scripts/watch.cjs",
+    "check": "node scripts/check-output.cjs",
+    "package:windows": "npm run build && npm run check && node scripts/package-windows.cjs",
+    "verify:catalog": "node scripts/verify-catalog.cjs",
+    "verify": "node scripts/verify-build.cjs && node scripts/verify-browser.cjs",
+    "verify:chap5": "node scripts/verify-clt-demo.cjs && node scripts/verify-chap5.cjs",
+    "verify:chap6": "node scripts/verify-sampling-plots.cjs && node scripts/verify-chap6.cjs",
+    "verify:chap7": "node scripts/verify-chap7.cjs",
+    "verify:chap1": "node scripts/verify-chap1.cjs",
+    "verify:decks": "node scripts/verify-decks.cjs",
+    "verify:review": "node scripts/verify-deck.cjs chap2-review"
+  }
+}

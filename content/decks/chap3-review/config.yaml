@@ -1,0 +1,9 @@
+id: chap3-review
+title: 第三章复习课
+course: 概率论与数理统计
+chapter: 3
+year: 2026
+author: Zida Li
+sources:
+  - slides.md
+output: Chap3-Review.html

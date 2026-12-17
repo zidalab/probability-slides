@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+.build-*/
+test-results/
+*.tmp
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*

@@ -1,0 +1,11 @@
+chapter: 2
+title: 随机变量及其分布
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-random-variable.md
+  - 02-discrete.md
+  - 03-cdf.md
+  - 04-continuous.md
+  - 05-function.md

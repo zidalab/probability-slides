@@ -1,0 +1,12 @@
+chapter: 1
+title: 概率论基本概念
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-course-introduction.md
+  - 02-events.md
+  - 03-frequency-probability.md
+  - 04-classical-geometric.md
+  - 05-conditional-probability.md
+  - 06-independence.md

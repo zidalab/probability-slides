@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 455" role="img" aria-label="会面问题阴影区域">
+<title>会面问题阴影区域</title>
+<rect width="650" height="455" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<rect x="145" y="45" width="350" height="350" fill="#f7fafb" stroke="#152d3b" stroke-width="3"/><polygon points="145,395 145,290 390,45 495,45 495,150 250,395" fill="#cfe8e4" stroke="#007a78" stroke-width="2"/><line x1="145" y1="395" x2="525" y2="395" stroke="#152d3b" stroke-width="3"/><line x1="145" y1="395" x2="145" y2="20" stroke="#152d3b" stroke-width="3"/><text x="530" y="403" text-anchor="middle" >x</text><text x="175" y="38" text-anchor="middle" >y</text><text x="130" y="426" text-anchor="middle" >O</text><text x="495" y="426" text-anchor="middle" >T</text><text x="118" y="60" text-anchor="middle" >T</text><text x="250" y="427" text-anchor="middle" >t</text><text x="110" y="299" text-anchor="middle" >t</text><line x1="145" y1="395" x2="495" y2="45" stroke="#152d3b" stroke-width="3"/>
+</g>
+</svg>

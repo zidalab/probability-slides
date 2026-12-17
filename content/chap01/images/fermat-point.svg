@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="费马点示意图">
+<title>费马点示意图</title>
+<rect width="680" height="350" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<path d="M85 300 L310 40 L570 320 Z" fill="none" stroke="#007a78" stroke-width="3"/><line x1="310" y1="170" x2="85" y2="300" stroke="#152d3b" stroke-width="3"/><line x1="310" y1="170" x2="310" y2="40" stroke="#152d3b" stroke-width="3"/><line x1="310" y1="170" x2="570" y2="320" stroke="#152d3b" stroke-width="3"/><text x="65" y="325" text-anchor="middle" >B</text><text x="310" y="38" text-anchor="middle" >A</text><text x="598" y="335" text-anchor="middle" >C</text><text x="310" y="207" text-anchor="middle" >P</text>
+</g>
+</svg>

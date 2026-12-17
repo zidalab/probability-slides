@@ -1,0 +1,32 @@
+name: Publish offline release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    if: github.event.repository.visibility == 'public' && !github.event.deleted
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Build, check and package all decks
+        run: npm run package:windows
+      - name: Publish the tagged version with its offline ZIP
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          gh release create "$env:GITHUB_REF_NAME" "release/probability-slides-offline.zip" --repo "$env:GITHUB_REPOSITORY" --verify-tag --latest --title "概率论与数理统计 $env:GITHUB_REF_NAME" --notes "离线播放请下载下方的 probability-slides-offline.zip，完整解压后用浏览器打开 index.html。需要编辑课件时请下载 Source code。"

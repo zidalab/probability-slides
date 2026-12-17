@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Keep CRLF in the repository as well as in GitHub's Download ZIP.
+*.bat -text
+*.ps1 text eol=crlf
+*.png binary
+*.woff binary
+*.woff2 binary
+*.jpg binary
+*.mp4 binary

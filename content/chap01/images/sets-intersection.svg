@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="intersection">
+<title>intersection</title>
+<rect width="680" height="350" fill="white"/>
+<g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="30" fill="#152d3b" stroke-linejoin="round">
+<defs><clipPath id="clip-a"><ellipse cx="285" cy="175" rx="150" ry="100"/></clipPath><mask id="outside-b"><rect width="680" height="350" fill="white"/><ellipse cx="395" cy="175" rx="150" ry="100" fill="black"/></mask></defs><rect x="35" y="35" width="610" height="280" rx="3" fill="#f6f9fa" stroke="#637882" stroke-width="2"/><text x="615" y="295" text-anchor="middle" >S</text><ellipse cx="285" cy="175" rx="150" ry="100" fill="none" stroke="#007a78" stroke-width="3"/><ellipse cx="395" cy="175" rx="150" ry="100" fill="none" stroke="#b45632" stroke-width="3"/><ellipse cx="395" cy="175" rx="150" ry="100" fill="#cfe8e4" clip-path="url(#clip-a)"/><text x="205" y="180" text-anchor="middle" >A</text><text x="475" y="180" text-anchor="middle" >B</text>
+</g>
+</svg>

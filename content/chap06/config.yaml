@@ -1,0 +1,12 @@
+chapter: 6
+title: 样本及抽样分布
+course: 概率论与数理统计
+year: 2026
+author: Zida Li
+sources:
+  - 01-random-sample.md
+  - 02-histogram-boxplot.md
+  - 03-statistics.md
+  - 04-sampling-distributions.md
+  - 05-normal-sampling.md
+  - 06-tables-and-references.md

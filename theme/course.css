@@ -1,0 +1,153 @@
+/* Shared lecture theme. Original Chapter 3 teal, ink and LectureSans retained. */
+:root { --ink:#152d3b; --muted:#647781; --teal:#007a78; --pale:#edf7f6; --line:#dbe5e8; }
+body { background:#fff; }
+.reveal { font-family:LectureSans,"Microsoft YaHei","PingFang SC",sans-serif; font-size:28px; color:var(--ink); }
+.reveal .slides { text-align:left; }
+.reveal .slides section.slide { box-sizing:border-box; padding:30px 58px 36px; height:720px; border-top:6px solid var(--teal); }
+.reveal h1,.reveal h2,.reveal h3 { font-family:inherit; color:var(--ink); font-weight:700; text-transform:none; margin:0 0 20px; line-height:1.35; }
+.reveal h1 { font-size:58px; }
+.reveal h2 { font-size:38px; padding-bottom:16px; border-bottom:1px solid var(--line); }
+.reveal h3 { font-size:30px; }
+.reveal p { margin:0 0 15px; line-height:1.6; }
+.reveal ul,.reveal ol { margin:0 0 18px 1.15em; display:block; }
+.reveal li { margin-bottom:10px; line-height:1.6; }
+.reveal a { color:var(--teal); }
+.chapter-label { color:var(--teal); font-size:16px; margin-bottom:12px; letter-spacing:1px; }
+.slide-content { width:100%; }
+.slide-content.grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.slide-content > .fragment { margin-bottom:16px; }
+.component,.card,.note { padding:14px 22px; border-left:4px solid var(--teal); background:var(--pale); margin:14px 0; }
+.component > :last-child,.card > :last-child,.note > :last-child { margin-bottom:0; }
+.card,.component-example { border:1px solid var(--line); background:#f5f8f9; }
+.label,.component-label { color:var(--teal); font-size:19px; font-weight:600; margin-bottom:5px; }
+.component-question,.component-important { border-left-color:#a16b1c; background:#fff8e8; }
+.slide-footer { position:absolute; left:58px; right:58px; bottom:13px; font-size:14px; color:var(--muted); display:flex; justify-content:space-between; }
+.slide[data-type=title] { padding-top:125px!important; }
+.slide[data-type=title] h2 { border:0; font-size:56px; max-width:1050px; }
+.slide[data-type=section] h2 { font-size:48px; margin-top:45px; }
+.slide[data-type=question] { border-top-color:#a16b1c!important; }
+.slide[data-type=summary] .slide-content { border-left:4px solid var(--teal); padding-left:22px; box-sizing:border-box; }
+.reveal table { border-collapse:collapse; margin:14px auto; font-size:25px; }
+.reveal table th { background:var(--pale); color:var(--ink); }
+.reveal table th,.reveal table td { padding:9px 18px; border-bottom:1px solid var(--line); text-align:center; }
+.reveal table tbody tr:last-child td { border-bottom:2px solid #88bdb6; }
+.reveal img,.reveal svg { max-width:100%; max-height:380px; }
+.reveal svg.diagram { display:block; width:520px; height:230px; margin:8px auto; }
+.reveal svg.diagram text { font-family:LectureSans,Georgia,serif; fill:var(--ink); font-size:22px; }
+.reveal svg.diagram[data-name=point] { width:340px; height:160px; }
+.reveal svg.diagram[data-name=mapping] { width:600px; height:180px; }
+.reveal video { display:block; max-width:100%; max-height:420px; margin:auto; }
+.reveal pre { width:100%; font-size:20px; box-shadow:none; background:#f5f8f9; padding:15px; }
+.reveal .katex { font-size:1.05em; }
+.reveal .katex-display { margin:12px 0; }
+.reveal .controls { color:var(--teal); }
+.reveal .progress { color:var(--teal); height:4px; }
+.reveal .slide-number { background:var(--ink); font-size:14px; }
+.cover-sub { color:var(--teal); font-size:26px; }
+.cover-desc { color:var(--muted); }
+.cover-topics { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+.cover-topics span { border:1px solid #bdd6d2; padding:10px 18px; font-size:23px; }
+.columns { display:flex; gap:24px; }
+.columns > * { flex:1; min-width:0; }
+.knowledge { display:flex; gap:24px; align-items:center; }
+.knowledge-root { background:var(--teal); color:#fff; padding:24px; }
+.knowledge-items { border-left:3px solid #bfd9d5; padding-left:25px; flex:1; }
+.knowledge-items > div { padding:8px 16px; margin-bottom:10px; background:#f5f8f9; }
+@media print { .reveal .slides section.slide { border-top:6px solid var(--teal)!important; } }
+.slide[data-type=definition] .slide-content { border-left:4px solid var(--teal); background:#f4faf9; padding:18px 24px; box-sizing:border-box; }
+.slide[data-type=example] .slide-content { border-left:4px solid #31576d; padding-left:22px; box-sizing:border-box; }
+.slide[data-type=example] { border-top-color:#31576d!important; }
+
+/* Optional faithful PPT migration layout; authoring remains Markdown. */
+.slide-content.positioned { position:relative; height:500px; }
+.position-block { position:absolute; box-sizing:border-box; }
+.position-content { width:100%; transform-origin:top left; }
+.reveal .position-content p { margin:0; line-height:1.25; }
+.reveal .position-content .katex-display { margin:0; text-align:left; }
+.reveal .position-content .katex-display > .katex { text-align:left; }
+.reveal .position-content img { display:block; width:100%; height:auto; max-height:none; object-fit:contain; }
+.reveal .position-content > :last-child { margin-bottom:0; }
+
+/* Migrated chapters: readable lecture layout. Reveal alone scales the 16:9 viewport. */
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .slide-content { font-size:28px; line-height:1.45; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) p { line-height:1.45; margin:0 0 12px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) li { line-height:1.45; margin:0 0 12px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) h3 { font-size:30px; margin:0 0 16px; color:var(--teal); }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex { font-size:1em; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex-display { margin:14px 0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex-display > .katex { white-space:normal; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .columns { gap:40px; align-items:start; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .column { padding:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) img { display:block; margin:12px auto; max-height:320px; object-fit:contain; }
+.reveal .course-plot { display:block; width:100%; max-height:400px; margin:8px auto; }
+/* Compact offline explorer; all styles stay inside the CDF widget. */
+.reveal .cdf-region { font-size:16px; line-height:1.35; border:1px solid #c8deda; border-radius:5px; padding:12px 12px 8px; background:#fff; }
+.reveal .cdf-region-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; color:var(--teal); font-weight:600; margin-bottom:4px; }
+.reveal .cdf-region button { font:inherit; font-size:13px; line-height:1.4; color:var(--ink); border:1px solid #c8deda; background:#fff; border-radius:3px; padding:4px 6px; cursor:pointer; white-space:nowrap; }
+.reveal .cdf-region button:hover { background:var(--pale); border-color:var(--teal); }
+.reveal .cdf-region button:focus-visible,.reveal .cdf-region-chart:focus-visible { outline:2px solid var(--teal); outline-offset:2px; }
+.reveal .cdf-region-presets button[aria-pressed="true"] { background:var(--teal); border-color:var(--teal); color:#fff; }
+.reveal .cdf-region-chart { display:block; width:100%; height:auto; max-height:none; touch-action:none; cursor:crosshair; }
+.reveal .cdf-region-chart text { font-family:LectureSans,Georgia,serif; font-size:18px; fill:var(--ink); }
+.reveal .cdf-region-areas [data-region] { stroke:transparent; stroke-width:2.5; }
+.reveal .cdf-region-areas [data-region="outside"] { fill:#f1f4f5; }
+.reveal .cdf-region-areas [data-region="center"] { fill:#edf2f1; }
+.reveal .cdf-region-areas [data-region="upper"],.reveal .cdf-region-areas [data-region="right"] { fill:#dfefec; }
+.reveal .cdf-region-areas [data-region="both"] { fill:#bbdbd4; }
+.reveal .cdf-region-areas [data-region].is-active { stroke:var(--teal); fill:#c8e6df; }
+.reveal .cdf-region-boundaries { fill:none; stroke:#8eb8b1; stroke-width:1.3; stroke-dasharray:4 4; }
+.reveal .cdf-region-axes { fill:none; stroke:var(--muted); stroke-width:1.5; }
+.reveal .cdf-region-ticks path { stroke:var(--muted); stroke-width:1.2; }
+.reveal .cdf-region-label { text-anchor:middle; font-size:18px; }
+.reveal .cdf-region-probability { fill:#b45632; stroke:white; stroke-width:1.5; }
+.reveal .cdf-region-probe path { fill:none; stroke:#b45632; stroke-width:1.5; stroke-dasharray:4 3; }
+.reveal .cdf-region-probe circle { fill:#fff; stroke:#b45632; stroke-width:2.5; }
+.reveal .cdf-region-readout { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 10px; background:var(--pale); border-left:3px solid var(--teal); font-variant-numeric:tabular-nums; margin:3px 0 8px; }
+.reveal .cdf-region-readout strong { color:var(--teal); font-size:19px; }
+.reveal .cdf-region-presets { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:5px 0; font-size:13px; }
+.reveal .cdf-region-presets > span:first-child { margin-right:3px; color:var(--muted); }
+.reveal .cdf-region-point-key { color:#a44f30; font-size:12px; margin-left:auto; }
+.reveal .cdf-region-help { margin-top:7px; color:var(--muted); font-size:12px; }
+.reveal .plot-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px 24px; }
+.reveal .plot-grid .course-plot { max-height:210px; }
+.reveal .plot-grid.three { grid-template-columns:1fr; gap:8px; }
+.reveal .plot-grid.three .course-plot { max-height:145px; }
+.reveal .plot-grid .course-plot text { font-size:32px; }
+
+/* Migrated chapters: emphasis and explicit teaching steps; Chapter 3 retains its theme. */
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) strong { font-weight:700; color:var(--teal); }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component { border-radius:4px; margin:12px 0; padding:12px 20px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component-example { border:1px solid #cddfdc; border-left:4px solid var(--teal); background:#f0f7f6; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component-label { font-size:21px; font-weight:700; margin-bottom:8px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .fragment { margin-bottom:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component > .fragment:last-child > :last-child { margin-bottom:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .column > .component:first-child { margin-top:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component strong { color:inherit; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card { max-width:850px; padding:12px 20px; }
+
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card { display:flex; align-items:center; gap:24px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card .label { margin:0; min-width:32px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card p { margin:0; }
+.reveal .slide#ch02-p091 img { max-height:210px; }
+
+
+/* Chapter 4 source illustrations retain their original proportions. */
+.reveal .slide[data-chapter="4"] img { max-height:270px; }
+.reveal .slide#ch04-p008 img { max-height:170px; }
+.reveal .slide[data-chapter="4"] .course-plot { max-height:260px; }
+
+/* Chapter 5 comparison charts use readable labels in each column. */
+.reveal .slide[data-chapter="5"] .column .course-plot text { font-size:36px; }
+.reveal .slide[data-chapter="5"] .course-plot { max-height:320px; }
+.reveal .slide[data-chapter="5"] img { max-height:260px; }
+
+/* Chapter 6: native statistical plots and source portraits. */
+.reveal .slide[data-chapter="6"] .course-plot { max-height:300px; }
+.reveal .slide[data-chapter="6"] img { max-height:260px; }
+.reveal #ch06-p018-1 .column:last-child { flex:1.86; align-self:center; }
+.reveal #ch06-p018-1 .column:not(:last-child) svg { max-height:245px !important; }
+.reveal #ch06-p018-1 .column:not(:last-child) text:not(:last-child) { font-size:14px; }
+
+/* A single chart spans the full standalone column, including the Poisson wrapper. */
+.reveal .slide[data-kind="standalone"] .plot-grid > .course-plot:only-child { grid-column:1 / -1; max-height:400px; }
+.reveal .slide[data-kind="standalone"] .plot-grid > .course-plot:only-child text { font-size:36px; }

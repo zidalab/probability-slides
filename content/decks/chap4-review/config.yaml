@@ -1,0 +1,9 @@
+id: chap4-review
+title: 第四章复习课
+course: 概率论与数理统计
+chapter: 4
+year: 2026
+author: Zida Li
+sources:
+  - slides.md
+output: Chap4-Review.html
